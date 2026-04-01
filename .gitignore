@@ -1,0 +1,197 @@
+# ============================================================
+# PYTHON
+# ============================================================
+__pycache__/
+*.py[cod]
+$py.class
+*.pyo
+*.pyd
+*.Python
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+MANIFEST
+
+# ============================================================
+# VIRTUAL ENVIRONMENTS
+# ============================================================
+.env
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-env/
+
+# ============================================================
+# GİZLİ / HASSAS BİLGİLER
+# ============================================================
+.env
+.env.local
+.env.*.local
+secrets.yaml
+secrets.json
+config/secrets.*
+credentials.json
+service_account.json
+*.pem
+*.key
+*.p12
+
+# ============================================================
+# JUPYTER NOTEBOOK
+# ============================================================
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+*.ipynb_metadata
+
+# ============================================================
+# VERİ DOSYALARI (büyük dosyaları repoya koyma)
+# ============================================================
+data/raw/
+data/processed/
+data/interim/
+data/external/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.sqlite
+*.db
+*.xlsx
+*.xls
+
+# Sadece örnek/küçük veri setlerini takip etmek istersen:
+!data/sample/
+
+# ============================================================
+# MAKİNE ÖĞRENMESİ - MODEL DOSYALARI
+# ============================================================
+models/
+saved_models/
+checkpoints/
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.tflite
+*.pb
+*.h5
+*.safetensors
+runs/
+
+# ============================================================
+# DENEY TAKİP ARAÇLARI
+# ============================================================
+mlruns/
+mlartifacts/
+wandb/
+.neptune/
+lightning_logs/
+tensorboard_logs/
+logs/
+*.tfevents.*
+
+# ============================================================
+# OPENCV / GÖRÜNTÜ İŞLEME
+# ============================================================
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.tif
+*.gif
+*.webp
+
+# Sadece örnek görselleri tutmak istersen:
+!assets/sample_images/
+
+# ============================================================
+# FASTAPI / WEB SUNUCU
+# ============================================================
+*.pid
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+*.log
+uvicorn.log
+
+# ============================================================
+# DOCKER
+# ============================================================
+.dockerignore
+docker-compose.override.yml
+
+# ============================================================
+# IDE - PyCharm
+# ============================================================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ============================================================
+# IDE - VS Code
+# ============================================================
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ============================================================
+# İŞLETİM SİSTEMİ
+# ============================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# ============================================================
+# MİSCELLANEOUS
+# ============================================================
+*.bak
+*.swp
+*.swo
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
